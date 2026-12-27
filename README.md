@@ -1,2 +1,5 @@
-# codeaibc-asif-commander-pixelmark
-COMMANDER PIXELMARK by Asif
+# COMMANDER PIXELMARK
+
+Built by **Asif** with CodeAIBC Studio.
+
+Live website: https://codeaibc.commandercity.org/asif/commander-pixelmark/
